@@ -1,0 +1,9 @@
+{
+  "manifest_version" : 3,
+  "name" : "R.A.M.G Assist",
+  "description" : "R.A.M.G Assist, the R.A.M.G stands for Researcher and Math Genuis. This is helpful children and adults, it keeps things fast, and accurate. It comes with a wikipedia frame with notes also with a variable list where you can add and edit in the popup. It's great for math, studying, and much more!",
+  "action" : {
+    "default_icon" : "icon.png",
+    "default_popup" : "hello.html"
+  }
+}
